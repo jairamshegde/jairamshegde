@@ -29,7 +29,7 @@
 
 **[active-learning-skills](https://github.com/jairamshegde/active-learning-skills)** is a set of three Claude Agent Skills that turn what I read and watch into notes I retain. The model handles compression and fact-checking. It also quizzes me, which is the only reliable way to find what I forgot.
 
-**LinkMark** rethinks bookmark management chat-first: you ask for the thing you half-remember instead of digging through folders, in one unified UI. Frontend is complete locally; the FastAPI backend and multi-agent RAG layer land next week. Recommendations and an Obsidian-style graph view come after. *Repo link soon.*
+Building Enterprise Agentic RAG..
 
 ## What I actually do
 
@@ -215,10 +215,10 @@ Day to day it's agents, retrieval and the architecture holding them together, mo
 
 ## Elsewhere
 
-- **Blog** — [The Architect's Mind](https://jairamshegde.github.io/thearchitectsmind/)
+- **Blog** — [The Architect's Mind](https://jairamhegde.in/writing/)
 - **LinkedIn** — [Jairam Hegde](https://linkedin.com/in/jairamshegde)
 - **Email** — [devjairamish@gmail.com](mailto:devjairamish@gmail.com)
 
 <p align="center">
-  <i>Open to conversations about agents, retrieval, and graphs.</i>
+  <i>Open to conversations about agents, RAG, and Eval Harness and Systems</i>
 </p>
